@@ -16,13 +16,17 @@ public class ScannerSolve {
 
         // 이곳에 코드를 작성하세요.
 
+        System.out.print("이름: ");
         String name = scanner.nextLine();
-        int score1 = scanner.nextInt();
-        int score2 = scanner.nextInt();
-        int sum = score1 + score2;
-        float avg = (float)sum/2;
+        System.out.print("국어 점수: ");
+        int korScore = scanner.nextInt();
+        System.out.print("영어 점수: ");
+        int engScore = scanner.nextInt();
 
-        System.out.printf("입력: %s, %d, %d %n", name, score1, score2);
+        int sum = korScore + engScore;
+        double avg = (double)sum/2; //  sum/2.0 와 값 동일 -> 연산시, 작은 타입을 큰 타입으로 자동 형변환
+
+        System.out.printf("입력: %s, %d, %d %n", name, korScore, engScore);
         System.out.printf("%s 님의 총점: %d, 평균: %.1f", name, sum, avg);
 
         scanner.close();
