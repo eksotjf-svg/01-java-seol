@@ -51,7 +51,7 @@ public class SwitchSolve {
 
         //switch Expresstion으로 구현
         switch (day) {
-            case "MON", "THE", "WED", "THR", "FRI" -> System.out.println("평일");
+            case "MON", "TUE", "WED", "THR", "FRI" -> System.out.println("평일");
             case "SAT", "SUN" -> System.out.println("주말");
             default -> System.out.println("알 수 없음");
         }
